@@ -10,7 +10,10 @@ General-purpose skills for coding agents, published as plugins. It holds Markdow
 - A skill first looks for the project's own rules and skills, and follows them where they differ.
 - A skill the agent can start on its own never pushes, publishes, deploys or deletes unless the user asked for it.
 - No skill is published without eval cases that should trigger it, cases that should not, and a comparison without it.
-- Text adapted from another repository keeps its license notice and is recorded with its source and commit.
+- Our skills may be based on other people's when the license allows it. Read the original, its open issues and its scripts,
+  then write our version. Credit the source, commit and license in `THIRD_PARTY.md`, and keep the license notice.
+- Each skill works alone. It may suggest another skill, but never depends on one being installed.
+- `autonomy` can be started only by the user.
 - Never name the owner's private projects or copy their content here.
 
 ## Git
