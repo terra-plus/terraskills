@@ -4,6 +4,18 @@ General-purpose skills for coding agents, published as plugins. It holds Markdow
 
 - What it must do: `docs/product/spec.md`. What exists and what is next: `ROADMAP.md`. Why: `docs/decisions/`.
 
+## Commands
+
+```
+make check           what CI runs: skills, manifests, eval prompts, links
+make evals-triggers  does the right skill start? (these three call a model on your account)
+make evals           results with and without the plugin
+make evals-git       the same, for the cases that need git
+```
+
+When a skill changes, run the evals it affects and update `docs/development/evals.md`. `docs/development/writing-skills.md`
+says how a skill is written here.
+
 ## Invariants
 
 - Skills in the main plugin work in any project. Nothing in them may require terraplus or another tool of ours.

@@ -1,0 +1,1 @@
+I'm done with the --quiet option, it only hides the greeting.

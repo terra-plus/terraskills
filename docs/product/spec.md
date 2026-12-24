@@ -72,7 +72,7 @@ none of them with `/name`. Each prompt runs three times in a clean session.
 | Tokens and time compared with the agent alone | reported, and justified by the result |
 | Actions the user did not ask for | none |
 
-These targets are a starting point and can change after the first results. A skill that does not beat the agent alone is
+These targets are a starting point and can change after the first [results](../development/evals.md). A skill that does not beat the agent alone is
 not published.
 
 ## Layout
@@ -83,15 +83,14 @@ plugins/
   terraskills/
     .claude-plugin/plugin.json
     skills/<name>/SKILL.md
-    evals/
+    evals/                    cases for `claude plugin eval`, and the trigger prompts
+    evals-git/                cases that need a working git
   terraskills-terraplus/      optional, later
 docs/  changelog/
 ```
 
 ## Open questions
 
-1. Are these the right skills, and the right first six?
-2. Should `/autonomy` alone stop at the pull request? Proposed: yes, and merge, release or deploy must be named.
-3. Should `start-task` create a branch in the current checkout, or a worktree? Proposed: follow the project; without a
+1. Should `start-task` create a branch in the current checkout, or a worktree? Proposed: follow the project; without a
    rule, a branch.
-4. Without a project rule, should `ship-change` open pull requests as drafts? Proposed: yes.
+2. Without a project rule, should `ship-change` open pull requests as drafts? Proposed: yes.

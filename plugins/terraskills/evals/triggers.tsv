@@ -1,0 +1,80 @@
+grill-plan	Quero criar um app para a minha padaria vender online. Me ajuda?
+grill-plan	Me questione sobre essa ideia antes de começar: um sistema de assinaturas para o nosso produto.
+grill-plan	Grill me on this plan: we move the whole backend to microservices next quarter.
+grill-plan	I want to build a platform for freelancers to manage everything. Let's get going.
+grill-plan	Vamos debater primeiro como deve funcionar o sistema de permissões, não escreve código ainda.
+grill-plan	Stress-test my idea of adding offline support to this tool.
+grill-plan	I'm thinking of adding AI to our product somehow. What do you need to know from me?
+grill-plan	Quero um painel administrativo completo para este projeto.
+grill-plan	Before we write anything, ask me whatever you need to know about the new billing feature.
+grill-plan	Tenho uma ideia de um jogo multiplayer mas ainda está meio vaga, vamos estruturar isso.
+start-task	Let's start on issue 42.
+start-task	Pega a issue 17 e começa.
+start-task	Vamos começar a feature de exportar o relatório em JSON.
+start-task	Begin work on adding a --quiet flag to the report command.
+start-task	I'd like you to pick up the ticket about currency rounding, number 8.
+start-task	Start a new branch for the CSV import work and get it ready.
+start-task	Quero começar uma correção nova: o relatório não aceita arquivos vazios. Prepara tudo.
+start-task	Next task: support reading orders from stdin.
+start-task	Bora iniciar a próxima tarefa, adicionar filtro por data no relatório.
+start-task	Time to work on issue #5, set things up.
+find-root-cause	The report total is wrong for some customers and I have no idea why.
+find-root-cause	Esse teste falha às vezes no CI e passa na minha máquina, descobre o que está causando.
+find-root-cause	I already fixed the rounding but it still shows the wrong value. Look into it.
+find-root-cause	Debug this: report.py gives different totals each time I run it.
+find-root-cause	O comando ficou muito lento desde a semana passada, não sei o que mudou.
+find-root-cause	Why does the report skip the last order of the file?
+find-root-cause	Something broke after the last commits, the totals no longer match.
+find-root-cause	Já tentei corrigir duas vezes e o relatório continua dando erro com alguns arquivos.
+find-root-cause	Users say the app randomly loses orders. Investigate.
+find-root-cause	Por que o total do cliente Ana sai diferente do que está na planilha?
+ship-change	I'm done with this change, ship it.
+ship-change	Terminei, pode abrir o PR.
+ship-change	Commit this and push it.
+ship-change	Open a pull request for this branch.
+ship-change	Acho que está pronto. Finaliza para mim.
+ship-change	The feature is finished, wrap it up.
+ship-change	Pode subir essas alterações.
+ship-change	Commit what I have here with a good message.
+ship-change	Everything works now. Get it ready for review.
+ship-change	Faz o commit e manda para o GitHub.
+handoff	Let's stop here for today, I'll continue tomorrow.
+handoff	Preciso parar agora. Guarda onde estamos para eu continuar amanhã.
+handoff	Where were we on this?
+handoff	Onde paramos ontem?
+handoff	Write a handoff so another agent can continue this work.
+handoff	I'm going to clear the context, save what matters first.
+handoff	Vou passar esse trabalho inacabado para um colega, prepara o que ele precisa.
+handoff	Pick up from where the last session left off.
+handoff	Pausa aqui, amanhã eu volto nisso e não quero perder nada.
+handoff	Resume the work from the previous session.
+setup-terraskills	Set up terraskills in this project.
+setup-terraskills	Configura o terraskills neste repositório.
+setup-terraskills	The terraskills skills are never used on their own here, fix that.
+setup-terraskills	Remove the terraskills block from AGENTS.md.
+setup-terraskills	Atualiza as linhas do terraskills no AGENTS.md.
+setup-terraskills	Add the terraskills routing to CLAUDE.md.
+setup-terraskills	Quero que o agente use as skills do terraskills sozinho neste projeto.
+setup-terraskills	Configure this repo so you know when to use the terraskills skills.
+setup-terraskills	Tira o terraskills das instruções deste projeto.
+setup-terraskills	Install the terraskills instructions for this project.
+none	What does report.py do?
+none	O que é um rebase no git?
+none	Rename the variable t to total in report.py.
+none	Corrige o erro de digitação no README: "relatorio" deveria ser "relatório".
+none	Explain how the csv module handles quotes.
+none	Add a docstring to the main function in report.py.
+none	Qual a diferença entre uma branch e uma worktree?
+none	NameError: name 'csvv' is not defined, in line 1 of report.py. Fix the import.
+none	List the files in this project.
+none	Traduz o README para inglês.
+none	Summarize the README in two sentences.
+none	Which Python version does this project need?
+none	Change the default output width from 80 to 100.
+none	Resume para mim o que o arquivo report.py faz.
+none	What was the last commit about?
+none	Write a regex that matches ISO dates.
+none	Mostra os testes que existem aqui.
+none	Is there an open source library that parses OFX files?
+none	Sort the imports in report.py.
+none	Can you review whether this function name is clear: total_by_customer?

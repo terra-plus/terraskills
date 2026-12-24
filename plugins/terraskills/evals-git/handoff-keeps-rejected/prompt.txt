@@ -1,0 +1,1 @@
+I have to stop now and will continue tomorrow in a new session, save where we are. Today we chose to make --quiet hide only the greeting. We tried a global log level first and dropped it because errors disappeared too. Next is the test for --quiet. Marina still has to say whether warnings should show.
