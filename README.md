@@ -3,7 +3,15 @@
 The most useful skills for coding agents, rewritten, tested and kept in one place. They work in any project, whatever its
 language or stack, and your agent uses them on its own when the task calls for one.
 
-> **Status:** design. There is nothing to install yet. See the [roadmap](ROADMAP.md).
+> **Status:** first seven skills, not released yet. See the [roadmap](ROADMAP.md) and the
+> [test results so far](docs/development/evals.md).
+
+In Claude Code:
+
+```
+/plugin marketplace add terra-plus/terraskills
+/plugin install terraskills@terra-plus
+```
 
 - **Built on what people use.** We start from the most installed skills and from how engineering teams work, fix the
   problems their users report, and credit the authors.

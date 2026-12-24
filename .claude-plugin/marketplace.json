@@ -1,0 +1,12 @@
+{
+  "name": "terra-plus",
+  "owner": { "name": "Terra+", "url": "https://github.com/terra-plus" },
+  "metadata": { "description": "Skills for coding agents, by Terra+." },
+  "plugins": [
+    {
+      "name": "terraskills",
+      "source": "./plugins/terraskills",
+      "description": "Tested skills for any project: question a plan, start a task, find a root cause, ship, hand off, or hand over the whole job."
+    }
+  ]
+}

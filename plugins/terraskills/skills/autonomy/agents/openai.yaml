@@ -1,0 +1,5 @@
+interface:
+  display_name: "Autonomy"
+  short_description: "Hand over a whole job, within safety limits"
+policy:
+  allow_implicit_invocation: false

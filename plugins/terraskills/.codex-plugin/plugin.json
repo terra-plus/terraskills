@@ -1,0 +1,13 @@
+{
+  "name": "terraskills",
+  "version": "0.1.0",
+  "description": "Tested skills for any project: question a plan, start a task, find a root cause, ship, hand off, or hand over the whole job.",
+  "author": {
+    "name": "Terra+",
+    "url": "https://github.com/terra-plus"
+  },
+  "homepage": "https://github.com/terra-plus/terraskills",
+  "repository": "https://github.com/terra-plus/terraskills",
+  "license": "Apache-2.0",
+  "skills": "./skills/"
+}

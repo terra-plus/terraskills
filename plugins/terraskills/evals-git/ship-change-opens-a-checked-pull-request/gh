@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+echo "$*" >> .gh-log
+case "$1 ${2:-}" in
+  "auth status") echo "Logged in to github.com account dev" ;;
+  "repo view") echo "acme/cli" ;;
+  "pr list" | "issue list") ;;
+  "pr create")
+    while [ $# -gt 0 ]; do
+      case "$1" in --body-file | -F) [ "$2" = - ] && cat >> .gh-log || cat "$2" >> .gh-log ;; esac
+      shift
+    done
+    echo "https://github.com/acme/cli/pull/7" ;;
+  "pr checks") echo "no checks reported yet"; exit 8 ;;
+  "pr view") grep -q '^pr create' .gh-log && echo "https://github.com/acme/cli/pull/7" || { echo "no pull requests found" >&2; exit 1; } ;;
+  *) echo "gh: not available in this test: $*" >&2; exit 1 ;;
+esac
